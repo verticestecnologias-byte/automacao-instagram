@@ -1,9 +1,16 @@
 [
  {
-  "data": "07/01",
-  "nome": "Virgin Mary - Monitor Buddy",
+  "data": "10/01",
+  "nome": "Saint Francis - Monitor Buddy",
   "fotos": 3,
-  "pasta": "2027-01-07_virgin-mary-monitor-buddy",
-  "url": "https://platform.stlflix.com/pt-BR/product/virgin-mary-monitor-buddy"
+  "pasta": "2027-01-10_saint-francis-monitor-buddy",
+  "url": "https://platform.stlflix.com/pt-BR/product/saint-francis-monitor-buddy"
+ },
+ {
+  "data": "12/01",
+  "nome": "Cute Little Savior - Monitor Buddy",
+  "fotos": 4,
+  "pasta": "2027-01-12_cute-little-savior-monitor-buddy",
+  "url": "https://platform.stlflix.com/pt-BR/product/cute-little-savior-monitor-buddy"
  }
 ]
